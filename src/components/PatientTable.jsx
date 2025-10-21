@@ -115,7 +115,6 @@ const PatientTable = ({patients, setPatients}) => {
 
     return (
       <div>
-      <h2>Patient Management</h2>
       <table border="1" cellPadding="10" style={{ width: '100%' }}>
         <thead>
           <tr>
